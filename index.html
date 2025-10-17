@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile card</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="/app.js" defer></script>
+</head>
+
+<body>
+    <article data-testid="test-profile-card">
+
+        <figure data-testid="test-user-avatar">
+            <img src="/image/bg-pattern-card.svg" alt="" class="card">
+            <img src="/image/avater.jpeg" alt="" class="avatar">
+            <!-- <figcaption>The calm before chaos</figcaption> -->
+        </figure>
+
+        <header>
+            <h2 data-testid="test-user-name">
+                Adewoye Khalid
+            </h2>
+        </header>
+
+        <p data-testid="test-user-bio" class="bio">
+            I’m a front-end developer who enjoys bringing ideas to life on the web. I love building clean, responsive,
+            and easy-to-use websites that feel smooth and look great on any device.
+        </p>
+
+        <p data-testid="test-user-time">
+            <b>TIMEZONE</b>: Nigeria/Ibadan <br>
+            <!-- LOCAL TIME:
+            2025-10-17 10:25:00 -->
+        <p id="time"></p>
+        <p id="ms"></p>
+        </p>
+
+        <section class="ul">
+            <ul data-testid="test-user-hobbies">
+                <span>
+                    Hobbies
+                </span>
+
+                <li>
+                    Watching movies
+                </li>
+
+                <li>
+                    Coding
+                </li>
+
+                <li>
+                    Gaming
+                </li>
+            </ul>
+
+            <ul data-testid="test-user-dislikes">
+                <span>
+                    Dislikes
+                </span>
+
+                <li>
+                    Loud noises
+                </li>
+
+                <li>
+                    Crowded places
+                </li>
+
+                <li>
+                    Injustice
+                </li>
+
+                <li>
+                    Agrression
+                </li>
+            </ul>
+        </section>
+
+        <section data-testid="test-user-social-links">
+            <h2> Social Link</h2>
+            <nav>
+                <a href="https://x.com/" data-testid="test-user-social-x" target="_blank"><img src="/image/x.svg"
+                        alt=""></a>
+                <a href="https://discord.com/" data-testid="test-user-social-discord" target="_blank"><img
+                        src="/image/discord.svg" alt=""></a>
+                <a href="https://www.whatsapp.com/" data-testid="test-user-social-whatsapp" target="_blank"><img
+                        src="/image/whatsapp.svg" alt=""></a>
+            </nav>
+        </section>
+
+    </article>
+</body>
+
+</html>
