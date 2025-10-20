@@ -8,7 +8,7 @@ document.getElementById("btn").onclick = () => {
   window.location.href = "contact.html";
 };
 
-document.getElementById('btnn').onclick =() => {
-    Window.location.href ='about.html'
-}
 
+document.getElementById("btnn").onclick = () => {
+  window.location.href = "about.html";
+};
