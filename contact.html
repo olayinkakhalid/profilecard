@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contact.css">
+    <script src="contact.js" defer></script>
+    <title>Conatct Us</title>
+</head>
+<body>
+    <form action="" id="swapForm" id="f1">
+        <label for="username">Full name</label>
+        <input type="text" id="username" data-testid="test-contact-name" required>
+
+        <label for="mail">Email</label>
+        <input type="email" name="" id="mail" data-testid="test-contact-email" placeholder="name@example.com" required>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" required>
+
+        <textarea name="message" id="message" placeholder="Your message..." required></textarea>
+
+        <button type="submit" id="submit">
+            Submit
+        </button>
+
+        <h2 data-testid="test-contact-error-email" id="error">Your message must be at least 10 characters long</h2>
+        <h2 data-testid="test-contact-success" id="success">Success message</h2>
+    </form>
+
+</body>
+</html>

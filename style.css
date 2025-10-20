@@ -179,7 +179,7 @@ article section h2 {
 }
 
 article button {
-    padding: 8px 35px;
+    padding: 10px 35px;
     margin: 10px 50px;
     border: 1px solid white;
     background-color: var(--blue);
@@ -233,7 +233,7 @@ article .contact, .about {
 @media (min-width:321px) {
     article button  {
         padding: 8px 10px;
-        margin-left: 15px;
+        margin-left: 40gitpx;
         
         /* align-items: center;
         justify-content: center;
